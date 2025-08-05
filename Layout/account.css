@@ -1,0 +1,152 @@
+.checked {
+  color: orange;
+}
+
+.card-body {
+  font-size: 35px;
+}
+.movie-img {
+  height: 375px;
+  object-fit: cover;
+  width: 100%;
+}
+.ligaps li {
+  padding: 10px;
+}
+.fotbor {
+  border: 1px solid black;
+  border-radius: 25px;
+  font-size: 20px;
+  padding: 10px;
+}
+.fullfoot {
+  width: 100%;
+}
+.plan-card {
+  border-radius: 20px;
+  box-shadow: 6px 25px 0 rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.plan-card:hover {
+  transform: translateY(-5px);
+}
+.plan-header {
+  background-color: #f00;
+  color: #000;
+  padding: 1rem;
+}
+.plan-body {
+  padding: 1.5rem;
+  background-color: #fff;
+}
+.carousel-caption {
+  border-radius: 10px;
+  margin-bottom: 70px;
+}
+.movstyle h1,
+.movstyle p {
+  font-size: 3rem !important;
+  padding: 10px;
+
+}
+.tvstyle h1 {
+  font-size: 2.5rem !important;
+ padding-bottom: 355px;
+  text-align: center;
+
+}
+ .post-card {
+  position: relative;
+  color: white;
+}
+.post-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 90%;
+}
+.post-img {
+  height: 400px;
+  object-fit: cover;
+  width: 100%;
+}
+.movie-card .movie-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.movie-meta {
+  font-size: 0.9rem;
+  color: #555;
+}
+.added-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  
+}
+.label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.recent-comment {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+.comment-list {
+ 
+  padding: 20px;
+  border-radius: 5px;
+}
+.borstyle {
+  border-left: 12px solid #f00;
+  padding: 10px;
+}
+@media (max-width: 576px) {
+  .carousel-caption {
+    bottom: 20px;
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 576px) {
+  .movstyle h1,
+  .movstyle p {
+    font-size: 1.5rem !important;
+    padding: 10px;
+  }
+  
+}
+nav{
+  
+  
+  background-color:#FF1616;
+  height:70px;
+  
+  
+}
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 12px;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size: 20px;
+    
+}
+
+.nav-link{
+  color: white;
+}
+ul li{
+  margin-left:120px;
+  display: flex;
+  justify-content: space-between;
+}

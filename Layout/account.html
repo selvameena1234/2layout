@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Popflix - My Account</title>
+   <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+     <link rel="stylesheet" href="account.css" />
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  
+ 
+</head>
+<body>
+ <header class="bg-danger">
+  <nav class="navbar navbar-expand-lg container-fluid">
+    <div class="d-flex align-items-center">
+      <button
+        class="navbar-toggler me-2"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <a class="navbar-brand text-white fs-3 d-flex align-items-center" href="./index.html">
+        <img
+          src="pop.png"
+          alt="Logo"
+          width="50"
+          height="44"
+          class="align-text-top rounded-circle me-2"
+        />
+        Popflix
+      </a>
+    </div>
+
+
+
+    <div class="d-flex align-items-center ms-auto d-lg-none my-2 gap-3">
+      <div class="bg-white rounded-pill px-2 py-1 d-flex align-items-center" style="width: 200px">
+        <input
+          type="text"
+          class="form-control border-0 shadow-none"
+          placeholder="Search Here..."
+          style="background: transparent"
+        />
+        <i class="bi bi-search pe-2 fs-5"></i>
+      </div>
+      <a href="account.html" class="text-white text-decoration-none">
+        <i class="bi bi-person-circle fs-4"></i> <span class="fs-6"> Selva</span>
+      </a>
+    </div>
+
+    <div class="collapse navbar-collapse ms-5 mt-lg-0" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white fs-5" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white fs-5" href="Movies.html">Movies</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white fs-5" href="Tvshows.html">Tvshows</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white fs-5" href="Audiobook.html">Audiobook</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white fs-5" href="Blog.html">Blog</a>
+        </li>
+      </ul>
+
+    
+      <div class="d-none d-lg-flex align-items-center gap-3 me-5">
+        <div class="bg-white rounded-pill px-2 py-1 d-flex align-items-center" style="width: 200px">
+          <input
+            type="text"
+            class="form-control border-0 shadow-none"
+            placeholder="Search Here..."
+            style="background: transparent"
+          />
+          <i class="bi bi-search pe-2 fs-5"></i>
+        </div>
+        <a href="account.html" class="text-white text-decoration-none">
+          <i class="bi bi-person-circle fs-4"></i> <span class="fs-6">Hi, selva</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+   <div class="d-flex">
+    <div class="sidebar nav flex-column nav-pills bg-black p-3" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+      <button class="nav-link text-white active" id="v-account-tab" data-bs-toggle="pill" data-bs-target="#v-account" type="button" role="tab">My Account</button>
+      <button class="nav-link text-white" id="v-membership-tab" data-bs-toggle="pill" data-bs-target="#v-membership" type="button" role="tab">Membership</button>
+      <button class="nav-link text-white" id="v-downloads-tab" data-bs-toggle="pill" data-bs-target="#v-downloads" type="button" role="tab">Downloads</button>
+      <button class="nav-link text-white" id="v-signin-tab" data-bs-toggle="pill" data-bs-target="#v-signin" type="button" role="tab">Logout</button>
+    </div>
+
+
+    <div class="tab-content flex-grow-1 p-4" id="v-pills-tabContent" style="background: #f5f5f5">
+      
+      
+      <div class="tab-pane fade show active" id="v-account" role="tabpanel">
+        <div class="container d-flex justify-content-evenly flex-row p-3 gap-5">
+          <div>
+            <div class="label">Name</div>
+            <div class="value bg-danger rounded-3 text-center p-2">Selvameena</div>
+            <div class="label">Email</div>
+            <div class="value bg-danger rounded-3 text-center p-2 ">selva...@gmail.com</div>
+          </div>
+          <div>
+            <div class="label">Mobile</div>
+            <div class="value bg-danger rounded-3 text-center p-2">12334***</div>
+            <div class="label">Popflix ID</div>
+            <div class="value bg-danger rounded-3 text-center p-2">123*****</div>
+          </div>
+          <div>
+            <div class="label p-1">Added list</div>
+            <div class="added-list p-1">
+              <div><img src="spider.jpg" width="50px" alt="Spiderman" /> Spiderman</div>
+              <div><img src="red.jpg"  width="50px" alt="John Wick" /> John Wick</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="tab-pane fade" id="v-membership" role="tabpanel">
+        <div class="container d-flex justify-content-evenly flex-row p-5 gap-5">
+          <div>
+            <h1>Account</h1>
+            <p>Membership Details</p>
+            <h3 class="value bg-danger rounded-3 text-center p-3">Member since April 2023</h3>
+            <div class="fw-bold mb-1">Basic Plan</div>
+            <div class="fw-bold mb-1">Next Payment: 23 Jun 2025</div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="plan-card">
+              <div class="plan-header text-center">
+                <h4 class="fw-bold mb-1">BASIC PLAN</h4>
+                <small>One Device</small>
+              </div>
+              <div class="plan-body text-center">
+                <p class="fw-bold fs-5">Starting @ ₹299/month</p>
+                <small class="text-muted d-block mb-2">Billed monthly or annually</small>
+                <p><i class="fa-solid fa-check fa-lg" style="color: #ec0909;"></i> High Definition (HD)</p>
+                <p> <i class="fa-solid fa-check fa-lg" style="color: #ec0909;"></i>  Single screen access on any device</p>
+                <button class="btn bg-danger mt-2">SUBSCRIBE NOW</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="v-downloads" role="tabpanel">
+        <div class="downloads-content">
+          <h2>My Downloads</h2>
+          <div class="download-item d-flex align-items-center mb-4">
+            <img src="spider.jpg" width="100px" alt="Spiderman" />
+            <div class="download-info ms-3">
+              <strong>Spiderman</strong> <br />
+              <span class="fw-bolder">4K Ultra HD</span> · <span class="fw-bolder">9.5 ratings</span> · <span class="fw-bolder">1hr 45 min</span>
+            </div>
+            <div class="download-status ms-auto text-center fw-bolder">
+             <i class="fa-solid fa-download fa-lg" style="color: #2bff00;"></i> Downloaded
+            </div>
+          </div>
+          <div class="download-item d-flex align-items-center mb-4">
+            <img src="red.jpg" width="100px" alt="John Wick" />
+            <div class="download-info ms-3">
+              <strong>John Wick</strong> <br />
+              <span class="fw-bolder">4K Ultra HD</span> · <span class="fw-bolder">9.5 ratings</span> · <span class="fw-bolder">1hr 45 min</span>
+            </div>
+            <div class="download-status ms-auto text-center fw-bolder">
+            <i class="fa-solid fa-download fa-lg" style="color: #2bff00;"></i>   Downloaded
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="tab-pane fade" id="v-signin" role="tabpanel">
+        <div class="container p-4">
+          <h2>SIGN IN</h2>
+          <form class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Enter your Name" />
+            </div>
+            <div class="col-md-6">
+              <label for="mobile" class="form-label">Mobile Number</label>
+              <input type="text" class="form-control" placeholder="Enter your Mobile Number" />
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email ID</label>
+              <input type="email" class="form-control" placeholder="Enter Email ID" />
+            </div>
+            <div class="col-md-6">
+              <label for="otp" class="form-label">OTP</label>
+              <input type="text" class="form-control" placeholder="Enter your OTP" />
+            </div>
+            <div class="col-12">
+              <button class="btn btn-danger w-100">SUBMIT NOW</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
